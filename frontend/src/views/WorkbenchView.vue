@@ -1,5 +1,14 @@
 <template>
   <section class="page" :data-module="meta.key">
+    <RouterLink v-if="meta.key === 'seed'" class="bag-entry-banner" to="/bag-receipt/import" data-testid="seed-bag-receipt-entry">
+      <span class="bag-entry-icon">📦</span>
+      <span class="bag-entry-text">
+        <strong>分袋收种文件导入已上线</strong>
+        <small>手机导入分袋清册 → 入圃点收回执逐袋确认数量与差额 → 库位扫描入位 → 门岗 / 供苗核销，可发库存一袋只入一次。</small>
+      </span>
+      <span class="bag-entry-cta">进入文件点收 →</span>
+    </RouterLink>
+
     <header class="page-head">
       <div>
         <h2>{{ meta.name }}</h2>
